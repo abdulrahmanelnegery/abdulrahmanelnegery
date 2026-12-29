@@ -77,7 +77,7 @@ Embeddable contact-sharing widget with a WhatsApp / SMS OTP auth flow. In produc
 
 ---
 
-## Open Source
+## Reference Projects
 
 From-scratch reference implementations. Each has passing tests from a clean clone and green CI.
 
@@ -94,7 +94,7 @@ Multi-tenant booking API with a concurrency-safe reservation path.
 Real-time event delivery: API to queued job to Redis channel to a Node WebSocket service to the browser.
 - Identical JSON payload from Redis through to the client; a short-lived HMAC token is checked on socket connect and the connection is closed with 4001 if it is bad
 
-### [laravel-blueprint](https://github.com/abdulrahmanelnegery/laravel-blueprint)
+### laravel-blueprint (source private)
 `Laravel · Pest · PHPStan L8 · Pint`
 
 How I layer a Laravel app: HTTP, application, domain, infrastructure, with one feature wired end to end through all four.
@@ -106,7 +106,7 @@ How I layer a Laravel app: HTTP, application, domain, infrastructure, with one f
 Webhook delivery service. Built to learn Go properly.
 - Transactional outbox written in the same transaction as the event; a worker pool claims batches with `FOR UPDATE SKIP LOCKED`, HMAC-signs each POST, retries on exponential backoff, dead-letters, and can replay
 
-### [ledgerline](https://github.com/abdulrahmanelnegery/ledgerline)
+### ledgerline (source private)
 `Java 21 · Spring Boot 3 · JPA · Flyway · Testcontainers`
 
 Double-entry ledger API. Built to learn Spring Boot properly.
